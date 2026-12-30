@@ -1,0 +1,25 @@
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#221b1d;--muted:#625b5a;--red:#b21225;--paper:#fbf8f4;--line:#e4ddda}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+a{color:var(--red);font-weight:600;text-underline-offset:.2em}
+header,footer,main{max-width:1120px;padding-inline:5%;margin:auto}
+header,footer,nav,.logo{display:flex;align-items:center;justify-content:space-between;gap:22px}
+header{height:92px}header a,footer a{text-decoration:none}nav a,footer a{font-size:.92em}
+.logo{gap:10px;font-size:23px;letter-spacing:-1px;font-weight:750;color:var(--ink)}
+.logo img{border-radius:11px;width:42px}
+h1,h2,h3,p{margin:0 0 1rem}
+h1,h2,h3{line-height:1.04;letter-spacing:-.045em}
+h1{font-size:clamp(42px,6.1vw,80px)}h2{font-size:clamp(26px,3vw,40px);margin-top:42px}h3{font-size:23px}
+p{color:var(--muted)}.lead{font-size:clamp(18px,2.1vw,22px);max-width:37em;line-height:1.45}
+.hero{display:grid;grid-template-columns:1.28fr 1fr;align-items:center;gap:5%;padding-block:52px 80px}
+.hero h1 span{color:var(--red)}.hero aside{background:linear-gradient(148deg,#e5383b,#8d051e);border-radius:36px;max-height:590px;overflow:hidden;padding:38px 12% 0}
+.hero aside img{display:block;width:100%;border:5px solid #201719;border-radius:12% / 5.5%;box-shadow:0 10px 35px #4e0b20aa;transform:rotate(4deg);transform-origin:center top}
+.eyebrow{display:block;color:var(--red);font-size:13px;font-weight:750;letter-spacing:.13em;text-transform:uppercase;margin-bottom:18px}
+.cta{display:inline-block;margin-top:12px;padding:13px 22px;background:var(--red);color:white;border-radius:28px;text-decoration:none}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+article{background:white;border:1px solid var(--line);border-radius:24px;padding:26px}
+article p{margin:0}.copy{max-width:830px;padding-block:58px}.copy h1{font-size:clamp(40px,6vw,65px)}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-block:34px;flex-wrap:wrap;font-size:15px}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{font-weight:650;cursor:pointer}details p{margin:12px 0 4px}
+@media(max-width:730px){.hero,.cards{display:block}.hero{padding-block:28px 14px}.hero aside{margin:38px auto 28px;max-width:370px;max-height:460px}article{margin-bottom:16px}nav,header,footer{gap:12px}nav a{font-size:14px}.logo{font-size:20px;gap:6px}.logo img{width:32px}.copy{padding-block:24px}.copy a{overflow-wrap:anywhere}}
